@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# local triage notes — candid quality judgements about third-party repos; keep private
+CANDIDATES.md
